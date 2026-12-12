@@ -4,4 +4,4 @@
 <br> 
 <h2>I am currently learning HTML/CSS</h2>
 <h3>View my main homepage: <a href = "https://freedomless-waffles.github.io/"> Page-link </a> 
-<p> I am currently working on Iron Key (Social media/community and development assistance) and continuing to learn more about code and do more mini projects and work on my homepage </p> 
+<p> Learning HTML/CSS and working on big projects and mini project, IKS Dev/community manager </p>
