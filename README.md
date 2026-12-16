@@ -3,4 +3,4 @@
 <br> 
 <h2>I am currently learning HTML/CSS</h2>
 <h3>View my main homepage: <a href = "https://freedomless-waffles.github.io/"> Page-link </a> 
-<p> Learning HTML/CSS and working on big projects and mini project, IKS Dev/community manager </p>
+<p> Learning HTML/CSS and working on big projects and mini project.</p>
